@@ -137,12 +137,12 @@ export function M3akChatbot() {
       <button
         onClick={() => setIsOpen(true)}
         className="fixed bottom-24 right-4 rounded-full w-16 h-16 flex items-center justify-center shadow-lg text-2xl transition-all z-30 text-white"
-        style={{ backgroundColor: "#0078A8" }}
+        style={{ backgroundColor: "#1F2F56" }}
         onMouseEnter={(e) => {
-          ; (e.target as HTMLElement).style.backgroundColor = "#005F87"
+          ; (e.target as HTMLElement).style.backgroundColor = "#152240"
         }}
         onMouseLeave={(e) => {
-          ; (e.target as HTMLElement).style.backgroundColor = "#0078A8"
+          ; (e.target as HTMLElement).style.backgroundColor = "#1F2F56"
         }}
         title="M3ak - Assistance"
       >
@@ -156,7 +156,7 @@ export function M3akChatbot() {
       {/* Header */}
       <div
         className="p-4 rounded-t-lg flex items-center justify-between text-white"
-        style={{ backgroundColor: "#0078A8" }}
+        style={{ backgroundColor: "#1F2F56" }}
       >
         <div className="flex items-center gap-2">
           <span className="text-2xl">💬</span>
@@ -199,7 +199,7 @@ export function M3akChatbot() {
                 ? "text-white rounded-br-none"
                 : "bg-white text-gray-800 border border-gray-200 rounded-bl-none"
                 }`}
-              style={msg.role === "user" ? { backgroundColor: "#0078A8" } : {}}
+              style={msg.role === "user" ? { backgroundColor: "#1F2F56" } : {}}
             >
               {msg.content}
             </div>
@@ -243,7 +243,7 @@ export function M3akChatbot() {
             value={input}
             onChange={(e) => setInput(e.target.value)}
             placeholder={t("chat.placeholder")}
-            className="cih-input text-sm py-2"
+            className="sf-input text-sm py-2"
           />
           <button
             type="button"
@@ -253,7 +253,7 @@ export function M3akChatbot() {
           >
             🎤
           </button>
-          <button type="submit" disabled={isLoading || !input.trim()} className="cih-btn-primary px-4 py-2 text-sm flex-shrink-0 disabled:opacity-50">
+          <button type="submit" disabled={isLoading || !input.trim()} className="sf-btn-primary px-4 py-2 text-sm flex-shrink-0 disabled:opacity-50">
             {t("chat.send")}
           </button>
         </div>

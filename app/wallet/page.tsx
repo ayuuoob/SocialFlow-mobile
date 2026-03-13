@@ -36,7 +36,7 @@ export default function WalletPage() {
       <h1 className="text-2xl font-bold text-gray-900 mb-6">{language === "fr" ? "Ma Portefeuille" : "محفظتي"}</h1>
 
       {/* Wallet Balance Card */}
-      <div className="bg-gradient-to-r from-blue-600 to-blue-700 rounded-2xl p-6 text-white mb-8 shadow-lg">
+      <div className="sf-gradient rounded-2xl p-6 text-white mb-8 shadow-lg">
         <p className="text-sm opacity-90 mb-2">{language === "fr" ? "Solde actuel" : "الرصيد الحالي"}</p>
         <h2 className="text-3xl font-bold mb-4">2 350,00 MAD</h2>
         <div className="space-y-1 text-xs opacity-90">

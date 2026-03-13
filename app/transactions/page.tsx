@@ -13,7 +13,7 @@ const mockTransactions = [
     amount: 1500,
     currency: "MAD",
     status: "Complété",
-    reference: "CIH-2024-11-25-001",
+    reference: "SF-2024-11-25-001",
   },
   {
     id: "TRX-002",
@@ -23,7 +23,7 @@ const mockTransactions = [
     amount: 2800,
     currency: "MAD",
     status: "Complété",
-    reference: "CIH-2024-11-10-002",
+    reference: "SF-2024-11-10-002",
   },
   {
     id: "TRX-003",
@@ -33,7 +33,7 @@ const mockTransactions = [
     amount: 3500,
     currency: "MAD",
     status: "Complété",
-    reference: "CIH-2024-10-28-003",
+    reference: "SF-2024-10-28-003",
   },
   {
     id: "TRX-004",
@@ -43,7 +43,7 @@ const mockTransactions = [
     amount: 2000,
     currency: "MAD",
     status: "Complété",
-    reference: "CIH-2024-10-15-004",
+    reference: "SF-2024-10-15-004",
   },
   {
     id: "TRX-005",
@@ -53,7 +53,7 @@ const mockTransactions = [
     amount: 4000,
     currency: "MAD",
     status: "Complété",
-    reference: "CIH-2024-09-20-005",
+    reference: "SF-2024-09-20-005",
   },
 ]
 

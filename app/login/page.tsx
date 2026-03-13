@@ -33,7 +33,7 @@ export default function LoginPage() {
           email,
           phone: "212612345678",
           cin: "AB123456",
-          contractId: `CIH-${Date.now()}`,
+          contractId: `SF-${Date.now()}`,
           rib: "1234567890123456789",
         }
         setIsAuthenticated(true)

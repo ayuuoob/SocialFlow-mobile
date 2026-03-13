@@ -52,15 +52,17 @@ export function SidebarMenu({ isOpen, onClose }: SidebarMenuProps) {
         <div className="p-6 border-b border-gray-200">
           <div className="flex items-center gap-3">
             {/* Logo Image */}
-            <div className="w-10 h-10 relative overflow-hidden">
-              <img
-                src="/cih-social-logo.jpg"
-                alt="CIH Social+ Logo"
-                className="w-full h-full object-contain"
-              />
+            <div className="w-10 h-10 relative overflow-hidden bg-white rounded-full">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-10 h-10">
+                <path d="M32 4L8 16V32C8 46.4 18.4 59.2 32 62C45.6 59.2 56 46.4 56 32V16L32 4Z" fill="#1F2F56" />
+                <path d="M32 8L12 18V32C12 44.3 21.2 55.4 32 58C42.8 55.4 52 44.3 52 32V18L32 8Z" fill="#243A6A" />
+                <path d="M20 32L28 28L32 32L36 28L44 32" stroke="#2E7D32" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M24 36L28 32L32 36L36 32L40 36" stroke="#4CAF50" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M28 42C28 42 30 44 32 44C34 44 36 42 36 42" stroke="#C9A227" strokeWidth="2" strokeLinecap="round" />
+              </svg>
             </div>
             <div>
-              <h1 className="font-bold text-lg cih-text-blue">CIH Social+</h1>
+              <h1 className="font-bold text-lg sf-text-navy">SocialFlow</h1>
               <p className="text-xs text-gray-600">{language === "fr" ? "Sécurité financière" : "الأمان المالي"}</p>
             </div>
           </div>
@@ -74,7 +76,7 @@ export function SidebarMenu({ isOpen, onClose }: SidebarMenuProps) {
                 key={item.href}
                 href={item.href}
                 onClick={onClose}
-                className={`flex items-center gap-3 px-4 py-3 rounded-lg transition-colors text-sm font-medium ${isActive(item.href) ? "cih-nav-active bg-opacity-10" : "text-gray-700 hover:bg-gray-100"
+                className={`flex items-center gap-3 px-4 py-3 rounded-lg transition-colors text-sm font-medium ${isActive(item.href) ? "sf-nav-active bg-opacity-10" : "text-gray-700 hover:bg-gray-100"
                   }`}
               >
                 <span className="text-lg">{item.icon}</span>
@@ -90,14 +92,14 @@ export function SidebarMenu({ isOpen, onClose }: SidebarMenuProps) {
           <div className="mb-4 flex gap-2">
             <button
               onClick={() => setLanguage("fr")}
-              className={`flex-1 px-3 py-2 rounded text-sm font-medium transition-colors ${language === "fr" ? "cih-bg-orange text-white" : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+              className={`flex-1 px-3 py-2 rounded text-sm font-medium transition-colors ${language === "fr" ? "sf-bg-green text-white" : "bg-gray-100 text-gray-700 hover:bg-gray-200"
                 }`}
             >
               FR
             </button>
             <button
               onClick={() => setLanguage("ar")}
-              className={`flex-1 px-3 py-2 rounded text-sm font-medium transition-colors ${language === "ar" ? "cih-bg-orange text-white" : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+              className={`flex-1 px-3 py-2 rounded text-sm font-medium transition-colors ${language === "ar" ? "sf-bg-green text-white" : "bg-gray-100 text-gray-700 hover:bg-gray-200"
                 }`}
             >
               AR

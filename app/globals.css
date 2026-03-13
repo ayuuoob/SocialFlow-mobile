@@ -10,20 +10,22 @@
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
 
-  /* CIH Brand Colors */
-  --cih-blue: #0078a8;
-  --cih-orange: #f58220;
+  /* SocialFlow Brand Colors */
+  --sf-navy: #1F2F56;
+  --sf-green: #2E7D32;
+  --sf-gold: #C9A227;
+  --sf-bg: #F5F7FA;
   --cih-gray-light: #f5f7fa;
   --cih-gray-dark: #333333;
   --cih-white: #ffffff;
 
-  --primary: var(--cih-blue);
+  --primary: var(--sf-navy);
   --primary-foreground: oklch(0.985 0 0);
-  --secondary: var(--cih-orange);
+  --secondary: var(--sf-green);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: var(--cih-gray-light);
   --muted-foreground: oklch(0.556 0 0);
-  --accent: var(--cih-orange);
+  --accent: var(--sf-gold);
   --accent-foreground: oklch(0.985 0 0);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
@@ -56,11 +58,11 @@
   --card-foreground: oklch(0.985 0 0);
   --primary: oklch(0.985 0 0);
   --primary-foreground: oklch(0.205 0 0);
-  --secondary: var(--cih-orange);
+  --secondary: var(--sf-green);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.269 0 0);
   --muted-foreground: oklch(0.708 0 0);
-  --accent: var(--cih-orange);
+  --accent: var(--sf-gold);
   --accent-foreground: oklch(0.985 0 0);
   --border: oklch(0.269 0 0);
   --input: oklch(0.269 0 0);
@@ -149,34 +151,38 @@
 
 @layer components {
 
-  /* CIH Brand Utilities */
-  .cih-header {
-    background-color: var(--cih-blue);
+  /* SocialFlow Brand Utilities */
+  .sf-header {
+    background-color: var(--sf-navy);
     color: white;
   }
 
-  .cih-bg-orange {
-    background-color: var(--cih-orange);
+  .sf-bg-green {
+    background-color: var(--sf-green);
   }
 
-  .cih-text-blue {
-    color: var(--cih-blue);
+  .sf-bg-gold {
+    background-color: var(--sf-gold);
   }
 
-  .cih-gradient {
-    background: linear-gradient(to right, var(--cih-blue), #005f87);
+  .sf-text-navy {
+    color: var(--sf-navy);
+  }
+
+  .sf-gradient {
+    background: linear-gradient(to right, var(--sf-navy), #152240);
     color: white;
   }
 
-  .cih-nav-active {
-    background-color: var(--cih-blue);
+  .sf-nav-active {
+    background-color: var(--sf-navy);
     color: white;
     font-size: 0.875rem;
   }
 
   /* Button Classes */
-  .cih-btn-primary {
-    background-color: var(--cih-blue);
+  .sf-btn-primary {
+    background-color: var(--sf-navy);
     color: white;
     padding: 0.75rem 1rem;
     border-radius: 0.5rem;
@@ -186,16 +192,16 @@
     transition-duration: 150ms;
   }
 
-  .cih-btn-primary:hover {
-    background-color: #005f87;
+  .sf-btn-primary:hover {
+    background-color: #152240;
   }
 
-  .cih-btn-primary:disabled {
+  .sf-btn-primary:disabled {
     opacity: 0.5;
   }
 
-  .cih-btn-secondary {
-    background-color: var(--cih-orange);
+  .sf-btn-secondary {
+    background-color: var(--sf-green);
     color: white;
     padding: 0.75rem 1rem;
     border-radius: 0.5rem;
@@ -205,15 +211,15 @@
     transition-duration: 150ms;
   }
 
-  .cih-btn-secondary:hover {
-    background-color: #d97318;
+  .sf-btn-secondary:hover {
+    background-color: #1B5E20;
   }
 
-  .cih-btn-secondary:disabled {
+  .sf-btn-secondary:disabled {
     opacity: 0.5;
   }
 
-  .cih-input {
+  .sf-input {
     width: 100%;
     padding: 0.5rem 1rem;
     border: 1px solid rgb(209, 213, 219);
@@ -221,12 +227,12 @@
     background-color: white;
   }
 
-  .cih-input:focus {
+  .sf-input:focus {
     outline: none;
-    box-shadow: 0 0 0 2px var(--cih-blue);
+    box-shadow: 0 0 0 2px var(--sf-navy);
   }
 
-  .cih-card {
+  .sf-card {
     background-color: white;
     border-radius: 0.5rem;
     box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
@@ -235,7 +241,7 @@
   }
 
   /* RTL specific adjustments */
-  html[dir="rtl"] .cih-input {
+  html[dir="rtl"] .sf-input {
     text-align: right;
   }
 
