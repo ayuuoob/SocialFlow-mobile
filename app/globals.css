@@ -4,7 +4,7 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* CIH Care color palette */
+  /* SocialFlow-mobile color palette */
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
@@ -127,16 +127,20 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
     @apply bg-background text-foreground;
   }
+
   html {
     @apply scroll-smooth;
   }
+
   html[dir="rtl"] {
     direction: rtl;
     text-align: right;
   }
+
   html[dir="ltr"] {
     direction: ltr;
     text-align: left;
@@ -144,6 +148,7 @@
 }
 
 @layer components {
+
   /* CIH Brand Utilities */
   .cih-header {
     background-color: var(--cih-blue);
@@ -246,6 +251,7 @@
 }
 
 @layer utilities {
+
   /* Flexbox utilities for RTL */
   html[dir="rtl"] .flex {
     direction: rtl;

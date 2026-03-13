@@ -1,14 +1,14 @@
-🌟 CIH Care App
+🌟 SocialFlow-mobile App
 🌐 Aperçu
 
-CIH Care est une application mobile pensée pour accompagner les personnes en situation de vulnérabilité (santé, décès, précarité…) en leur offrant un accès simplifié à un e-wallet, des aides sociales, des avances CNSS et un suivi clair de leurs demandes.
+SocialFlow-mobile est une application mobile pensée pour accompagner les personnes en situation de vulnérabilité (santé, décès, précarité…) en leur offrant un accès simplifié à un e-wallet, des aides sociales, des avances CNSS et un suivi clair de leurs demandes.
 Ce dépôt contient le code source complet de l'application ainsi que son historique de mises à jour.
 
 🚀 Déploiement
 
 L’application est actuellement accessible en ligne à l'adresse suivante :
 
-👉 https://vercel.com/auoubfakraoui-1144s-projects/v0-cih-care-app
+👉 https://SocialFlow-mobile.vercel.app
 
 Vous pouvez consulter, tester et naviguer dans toutes les fonctionnalités directement depuis cette version déployée.
 
@@ -22,7 +22,7 @@ Chaque commit déclenche une nouvelle mise en production via Vercel.
 
 📦 Fonctionnalités Principales
 
-E-wallet CIH Care
+E-wallet SocialFlow-mobile
 
 Consultation du solde
 
@@ -46,7 +46,7 @@ Système multilingue (Français / Arabe – RTL)
 
 /lib - gestion des données mockées, helpers
 
-/public - assets, images, logo CIH Care
+/public - assets, images, logo SocialFlow-mobile
 
 /styles - configuration TailwindCSS
 

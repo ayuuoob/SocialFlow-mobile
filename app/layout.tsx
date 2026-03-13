@@ -11,7 +11,7 @@ const geist = Geist({ subsets: ["latin", "arabic"] })
 const geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "CIH Care - Filet de Sécurité Financière",
+  title: "SocialFlow-mobile - Filet de Sécurité Financière",
   description: "Solutions d'aide financière pour les situations de vulnérabilité",
   generator: "v0.app",
   viewport: {

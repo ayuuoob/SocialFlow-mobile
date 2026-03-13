@@ -28,8 +28,8 @@ export async function POST(req: Request) {
     const contextData = JSON.stringify(chatbotResponses[language as "fr" | "ar"] || chatbotResponses.fr)
 
     const systemInstruction = language === "ar"
-        ? `You are M3ak, a helpful financial assistant for CIH Care. You speak Arabic. Use this knowledge base: ${contextData}. Keep answers concise.`
-        : `You are M3ak, a helpful financial assistant for CIH Care. You speak French. Use this knowledge base: ${contextData}. Keep answers concise.`
+        ? `You are M3ak, a helpful financial assistant for SocialFlow-mobile. You speak Arabic. Use this knowledge base: ${contextData}. Keep answers concise.`
+        : `You are M3ak, a helpful financial assistant for SocialFlow-mobile. You speak French. Use this knowledge base: ${contextData}. Keep answers concise.`
 
     // Gemini 1.5 Flash supports system instructions, but for simplicity with this older SDK wrapper approach, 
     // let's rely on the prompt structure or just standard generation.
